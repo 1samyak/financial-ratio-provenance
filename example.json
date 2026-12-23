@@ -1,0 +1,57 @@
+{
+  "fields": {
+    "net_profit": {
+      "entity": "EXAMPLE",
+      "scope": "consolidated",
+      "currency": "USD",
+      "basis": "flow",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "value": 80,
+      "scale": 1000,
+      "source": "synthetic report p.2"
+    },
+    "revenue": {
+      "entity": "EXAMPLE",
+      "scope": "consolidated",
+      "currency": "USD",
+      "basis": "flow",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "value": 1,
+      "scale": 1000000,
+      "source": "synthetic report p.2"
+    },
+    "operating_cash_flow": {
+      "entity": "EXAMPLE",
+      "scope": "consolidated",
+      "currency": "USD",
+      "basis": "flow",
+      "start": "2026-07-01",
+      "end": "2026-12-31",
+      "value": 100,
+      "scale": 1000,
+      "source": "synthetic report p.5"
+    },
+    "current_assets": {
+      "entity": "EXAMPLE",
+      "scope": "consolidated",
+      "currency": "USD",
+      "basis": "stock",
+      "date": "2026-12-31",
+      "value": 4,
+      "scale": 1000,
+      "source": "synthetic report p.4"
+    },
+    "current_liabilities": {
+      "entity": "EXAMPLE",
+      "scope": "consolidated",
+      "currency": "USD",
+      "basis": "stock",
+      "date": "2026-12-31",
+      "value": 2000,
+      "scale": 1,
+      "source": "synthetic report p.4"
+    }
+  }
+}
